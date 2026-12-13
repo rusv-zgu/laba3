@@ -18,8 +18,15 @@
 
 <img width="1919" height="588" alt="image" src="https://github.com/user-attachments/assets/bf6fe78e-7a0e-4ee5-8e82-68e8a0c54fcd" />
 
-
 ## Задача 3
+
+<img width="1257" height="957" alt="image" src="https://github.com/user-attachments/assets/066a5981-e1c7-4806-a37c-31e4509c3ade" />
+
+<img width="1529" height="923" alt="image" src="https://github.com/user-attachments/assets/7f912324-dca4-4026-a3dd-c02141fa4359" />
+
+<img width="852" height="912" alt="image" src="https://github.com/user-attachments/assets/68ed3aa5-01f5-4ba0-89b9-19be99adf4de" />
+
+
 
 ## Задача 4
 
