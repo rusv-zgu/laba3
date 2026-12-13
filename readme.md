@@ -20,9 +20,15 @@
 
 ## Задача 3
 
+Подключение к контейнеру через `docker attach` и остановка сочетанием `Ctrl+C`.
+
 <img width="1257" height="957" alt="image" src="https://github.com/user-attachments/assets/066a5981-e1c7-4806-a37c-31e4509c3ade" />
 
+Повторный запуск контейнера, установка `Nano` и изменение порта nginx с 80 на 81. После `nginx -s reload` порт 80 недоступен, а порт 81 возвращает HTML-страницу.
+
 <img width="1529" height="923" alt="image" src="https://github.com/user-attachments/assets/7f912324-dca4-4026-a3dd-c02141fa4359" />
+
+Доступ через порт 8080 нарушился: Docker продолжал направлять запросы на порт 80 контейнера. Через `socat` настроено перенаправление 80 -> 81, после чего страница стала доступна. Затем работающий контейнер удалён командой `docker rm -f custom-nginx-t2`.
 
 <img width="852" height="912" alt="image" src="https://github.com/user-attachments/assets/68ed3aa5-01f5-4ba0-89b9-19be99adf4de" />
 
