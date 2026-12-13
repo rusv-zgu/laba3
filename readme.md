@@ -39,4 +39,9 @@
 
 ## Задача 4
 
+К контейнерам CentOS и Debian подключена одна папка хоста в `/data`. Из CentOS создан файл `from-centos.txt`, а на хосте — `from-host.txt`. В контейнере Debian выведены список и содержимое обоих файлов, что подтверждает доступ к общей папке.
+
+<img width="792" height="619" alt="image" src="https://github.com/user-attachments/assets/0fbe4621-eb56-4fbe-920e-57b2761ddd72" />
+
+
 ## Задача 5
