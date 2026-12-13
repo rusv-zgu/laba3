@@ -45,3 +45,14 @@
 
 
 ## Задача 5
+
+<img width="1893" height="885" alt="image" src="https://github.com/user-attachments/assets/30c47e4a-2187-4d69-b440-a6c8d8502dec" />
+
+<img width="1167" height="412" alt="image" src="https://github.com/user-attachments/assets/910b3937-3830-434c-bfc7-b206afaffe44" />
+
+<img width="807" height="136" alt="image" src="https://github.com/user-attachments/assets/2fe69b9f-2de2-4818-ae03-05663b7b6afb" />
+
+<img width="626" height="844" alt="image" src="https://github.com/user-attachments/assets/cbfda5db-aec2-40ea-8d33-e269e3f1ffab" />
+
+<img width="1456" height="284" alt="image" src="https://github.com/user-attachments/assets/ae20f0cc-75dc-456c-81b8-700b65eaa032" />
+
